@@ -1,0 +1,9 @@
+step,rows_after_step,rows_removed_in_step
+Initial load,8631,0
+Drop exact duplicate rows,8601,30
+Keep last row per Invoice ID,8576,25
+Standardise text,8576,0
+Absolute Quantity,8576,0
+Parse mixed dates,8576,0
+Correct Total if off by > 0.50,8576,0
+Drop rows without date,8514,62

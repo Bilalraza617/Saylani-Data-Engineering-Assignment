@@ -1,0 +1,1 @@
+1. Cleaned dataset contains 8,514 transactions and total revenue of 2,402,106.64.\n2. Branch A generated the highest total revenue: 830,389.01.\n3. 10 of 24 branch-quarter periods met or exceeded the 100,000 target.\n4. Highest branch-quarter revenue was 140,298.69 for Branch C in 2024Q4.\n5. Busiest average weekday was Saturday with 15.42 transactions per day.
